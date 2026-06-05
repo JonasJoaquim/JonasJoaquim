@@ -9,14 +9,15 @@ Acredito no poder do **Desenvolvimento Assistido por IA** (*Pair Programming* co
 
 ## 🛠️ Habilidades e Ferramentas
 
-*   Linguagens & Lógica: Python, C, JavaScript, SQL.
-*   Análise de Dados: Pandas, NumPy, Matplotlib, Limpeza de Dados, Manipulação de CSVs.
-*   Boas Práticas: Git/GitHub, Clean Code, Documentação (Docstrings), Modelagem de BD (Diagramas ER).
-*   IA Aplicada: Engenharia de Prompt, Prototipagem Ágil e Code Review automatizado.
+*   **Linguagens & Lógica:** Python, C, JavaScript, SQL.
+*   **Análise de Dados:** Pandas, NumPy, Matplotlib, Limpeza de Dados, Manipulação de CSVs.
+*   **Boas Práticas:** Git/GitHub, Clean Code, Documentação (Docstrings), Modelagem de BD (Diagramas ER).
+*   **IA Aplicada:** Engenharia de Prompt, Prototipagem Ágil e Code Review automatizado.
 
 ## 🚀 Projeto em Destaque
 
 **[Módulo Educacional de Programação em Python para Engenharia](https://github.com/JonasJoaquim/Projeto-Individual.git)**
+
 Desenvolvimento de um módulo auxiliar prático utilizando dados topográficos simulados (nuvem de pontos e declividade). 
 O objetivo do projeto é ensinar a importação, limpeza e visualização de dados utilizando bibliotecas padrão da indústria (NumPy, Pandas e Matplotlib), focado na fácil legibilidade e manutenção.
 
@@ -26,5 +27,5 @@ O objetivo do projeto é ensinar a importação, limpeza e visualização de dad
 
 ## 📫 Como me encontrar
 
-*   **LinkedIn:** www.linkedin.com/in/jonas-joaquim
+*   **LinkedIn:** [www.linkedin.com/in/jonas-joaquim](www.linkedin.com/in/jonas-joaquim)
 *   **E-mail:** jonasjoaquimsr@hotmail.com
