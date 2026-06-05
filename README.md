@@ -29,3 +29,4 @@ O objetivo do projeto é ensinar a importação, limpeza e visualização de dad
 
 *   **LinkedIn:** [www.linkedin.com/in/jonas-joaquim](www.linkedin.com/in/jonas-joaquim)
 *   **E-mail:** jonasjoaquimsr@hotmail.com
+*   **WhatsApp:** [(83) 98108-6780](https://wa.me/5583981086780)
